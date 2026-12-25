@@ -1,5 +1,7 @@
 function renderProducts(filter = "all") {
   const grid = document.getElementById("productGrid");
+  const lang = typeof getCurrentLang === "function" ? getCurrentLang() : "en";
+  const dict = (typeof MAPLESTACK_I18N !== "undefined" && MAPLESTACK_I18N[lang]) || { btn_preview: "Preview", btn_buy: "Buy Now →" };
   const filtered = filter === "all"
     ? MAPLESTACK_PRODUCTS
     : MAPLESTACK_PRODUCTS.filter((p) => p.category === filter);
@@ -19,8 +21,8 @@ function renderProducts(filter = "all") {
         <div>
           <div class="price-line">${p.priceLabel}</div>
           <div class="card-actions">
-            <button class="btn btn-outline btn-sm" onclick="openPreview('${p.id}')">Preview (${p.images.length})</button>
-            <a class="btn btn-sm" href="${p.payhipUrl}" target="_blank" rel="noopener">Buy Now →</a>
+            <button class="btn btn-outline btn-sm" onclick="openPreview('${p.id}')">${dict.btn_preview} (${p.images.length})</button>
+            <a class="btn btn-sm" href="${p.payhipUrl}" target="_blank" rel="noopener">${dict.btn_buy}</a>
           </div>
         </div>
       </div>
