@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MapleStack — Canada's All-in-One Digital Toolkit Hub</title>
+  <meta name="description" content="Digital products built in Toronto for Canadians in CAD ($): biweekly budgets, TFSA/RRSP/FHSA trackers, CRA checklists, Canadian ATS resumes, auto GST/HST invoices, Student AI Study Vault &amp; 2027 iPad planners." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="announce">
+    Built in Toronto for Canadian life • Instant Downloads in CAD ($) • Repeat customers save 20% with <strong>STACK20</strong>
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="logo" href="#">
+        <span class="logo-dot"></span>MapleStack<span class="logo-tld">.ca</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <a href="#stacks">All 6 Stacks</a>
+        <a href="#student-vault">Student Study Vault</a>
+        <a href="#vault">All-Access Vault</a>
+        <a href="#freebie">Free Cheat Sheet</a>
+        <a class="btn btn-sm" href="#vault">Get Vault Access</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="pill">Canada's Digital Toolkit Hub • Toronto, ON</div>
+      <h1>Stop adapting US templates. Get digital tools actually built for Canada.</h1>
+      <p>Biweekly CAD budgets, TFSA/RRSP/FHSA trackers, Canadian ATS resumes, auto GST/HST invoices, Student AI Study Vault, and 2027 iPad planners—all in one cohesive hub.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#stacks">Explore All 6 Stacks</a>
+        <a class="btn btn-outline" href="#freebie">Download Free 2027 Tax Cheat Sheet</a>
+      </div>
+      <div class="trust">
+        <span>✓ Priced in CAD ($)</span>
+        <span>✓ CRA &amp; Registered Account Ready</span>
+        <span>✓ Instant Delivery via Payhip</span>
+        <span>✓ 20% Repeat-Buyer Perk (STACK20)</span>
+      </div>
+    </section>
+
+    <section class="section" id="stacks">
+      <div class="section-head">
+        <h2>Shop by Canadian Stack</h2>
+        <p>Start with a single stack, preview every slide inside, or unlock everything in the All-Access Vault.</p>
+        <div class="filter-bar" id="filterBar" role="tablist" aria-label="Filter Stacks">
+          <button class="filter-btn active" data-filter="all">All Stacks (7)</button>
+          <button class="filter-btn" data-filter="money">Money &amp; Tax</button>
+          <button class="filter-btn" data-filter="career">Career &amp; Newcomer</button>
+          <button class="filter-btn" data-filter="business">Small Business</button>
+          <button class="filter-btn" data-filter="study">Planners &amp; Study</button>
+          <button class="filter-btn" data-filter="creator">Creator &amp; Social</button>
+          <button class="filter-btn" data-filter="home">Home &amp; Printables</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="productGrid"></div>
+    </section>
+
+    <section class="section" id="student-vault">
+      <div class="vault vault-pine">
+        <div>
+          <div class="pill pill-light">NEW • 5-Pillar AI Study System (ChatGPT + Gemini)</div>
+          <h2>Canadian Student Study &amp; Exam Vault</h2>
+          <p>Built around the top 5 ways Canadian students use ChatGPT &amp; Gemini: Studying &amp; Learning, Homework &amp; Math, English &amp; Writing (APA/MLA), Exam Prep &amp; Active Recall, and Research &amp; Coding.</p>
+          <p class="vault-meta">✓ 5-Tab Excel &amp; Google Sheets Vault • ✓ 1-Page Printable AI Study Cheat Sheet • ✓ Academic-Integrity Safe</p>
+        </div>
+        <div class="vault-box">
+          <div class="vault-price">$15 <span class="vault-unit">CAD</span></div>
+          <div class="vault-sub">Included FREE inside Stack 04 &amp; All-Access Vault</div>
+          <div class="vault-actions">
+            <button class="btn btn-full" onclick="openPreview('student-vault')">Preview Inside</button>
+            <a class="btn btn-outline-light btn-full" id="studentVaultBuyBtn" href="#payhip-student-vault" target="_blank" rel="noopener">Buy on Payhip →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="vault">
+      <div class="vault">
+        <div>
+          <div class="pill pill-dark">Best Value • Repeat Customer Favorite</div>
+          <h2>The MapleStack All-Access Canada Vault</h2>
+          <p>Unlock all 6 Canadian Stacks (16 flagship products + Free Tax Cheat Sheet)—plus every future template, 2027/2028 CRA tax update, and bilingual FR-CA release.</p>
+          <p class="vault-meta">✓ 100% upgrade credit if you already bought a single product • ✓ Instant ZIP download via Payhip</p>
+        </div>
+        <div class="vault-box">
+          <div class="vault-price">$99 <span class="vault-unit">CAD / yr</span></div>
+          <div class="vault-sub">or $149 CAD Lifetime Access (One-Time)</div>
+          <div class="vault-actions">
+            <a class="btn btn-full" id="allAccessBuyBtn" href="#payhip-all-access-vault" target="_blank" rel="noopener">Unlock All 6 Stacks →</a>
+            <button class="btn btn-outline-light btn-full" onclick="openPreview('all-access')">See Everything Inside</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="freebie">
+      <div class="lead-banner">
+        <div class="lead-grid">
+          <img src="assets/covers/Cover_FREE_2027_Tax_Cheat_Sheet.png" alt="2027 Canadian Registered Accounts & Tax Cheat Sheet" class="lead-img" />
+          <div class="lead-copy">
+            <div class="pill">100% Free Canadian Resource</div>
+            <h3>2027 Canadian Registered Accounts &amp; Tax Cheat Sheet (PDF)</h3>
+            <p>Compare TFSA, RRSP, FHSA &amp; RESP side-by-side on one crisp page—plus all key 2027 CRA filing &amp; contribution deadlines and your <strong>STACK20</strong> 20% off welcome code.</p>
+            <a class="btn" id="freebieDownloadBtn" href="#payhip-free-cheat-sheet" target="_blank" rel="noopener">Get Free PDF on Payhip ($0 CAD) →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>MapleStack</strong> • Built in Toronto, Ontario, Canada • <code>maplestack.ca</code><br />
+    Payments &amp; instant digital delivery powered by Payhip + Stripe Canada (CAD). Templates are for educational &amp; organizational use only.
+  </footer>
+
+  <!-- Interactive Product Inside-Preview Modal -->
+  <div class="modal-backdrop" id="previewModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close preview">✕</button>
+      <div class="modal-head">
+        <div>
+          <span class="modal-badge" id="modalBadge"></span>
+          <h3 id="modalTitle"></h3>
+        </div>
+        <div class="modal-price" id="modalPrice"></div>
+      </div>
+      <div class="modal-stage">
+        <img id="modalMainImg" src="" alt="Product preview" />
+      </div>
+      <div class="modal-thumbs" id="modalThumbs"></div>
+      <div class="modal-foot">
+        <p id="modalDesc"></p>
+        <div class="modal-cta">
+          <a class="btn" id="modalPayhipBtn" href="#" target="_blank" rel="noopener">Buy Instant Download (Payhip) →</a>
+          <a class="btn btn-outline" id="modalEtsyBtn" href="#" target="_blank" rel="noopener">View on Etsy Canada</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
